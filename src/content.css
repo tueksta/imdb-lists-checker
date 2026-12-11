@@ -42,3 +42,8 @@
 .iwc-ribbon:hover .iwc-ribbon-hover {
   opacity: 1;
 }
+
+.ipc-metadata-list-summary-item__c:has(.iwc-host),
+.ipc-metadata-list-summary-item__tc:has(.iwc-host) {
+  overflow: visible !important;
+}
