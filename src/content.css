@@ -43,7 +43,15 @@
   opacity: 1;
 }
 
+.ipc-shoveler:has(.iwc-host),
+.ipc-primary-image-list-card,
 .ipc-metadata-list-summary-item__c:has(.iwc-host),
 .ipc-metadata-list-summary-item__tc:has(.iwc-host) {
   overflow: visible !important;
+}
+
+
+.ipc-shoveler__grid:has(.iwc-host) {
+  padding-top: 8px !important;
+  margin-top: -8px !important;
 }
